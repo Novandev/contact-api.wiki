@@ -6,7 +6,7 @@ Welcome to the Contact-API wiki!
 ## API Endpoints
 
 ### Auth
-- [`POST` /auth/signup](https://github.com/Novandev/contact-api/wiki/Sign-up)
+- [`POST` /signup](https://github.com/Novandev/contact-api/wiki/Sign-up)
 
 ### Contacts
 - [`GET` /contacts/](https://github.com/Novandev/contact-api/wiki/Get-all-Contacts)
